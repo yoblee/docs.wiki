@@ -1,2 +1,2 @@
 Document
-- [python](https://github.com/yoblee/docs.wiki.git)
+- [python](https://github.com/yoblee/docs/wiki/python)
