@@ -1,2 +1,2 @@
-sidebar
-https://github.com/yoblee/docs.wiki.git
+Document
+- [python](https://github.com/yoblee/docs.wiki.git)
