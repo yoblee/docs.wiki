@@ -109,7 +109,13 @@ Pandas
     - //
     - `df.pivot_table(index=['컬럼명' ..], columns=['컬럼명' ..], values='컬럼명', aggfunc=['mean' ..])`
 
+- **pd.concat()**
+    - 병합 (axis=0 행방향 병합, axis=1 열방향 병항)
+    - `pd.concat([df1, df2], ignore_index=True, axis=1)`
 
+- **pd.merge()**
+    - 병합 데이터셋 간 공통키를 기준으로 병합
+    - `pd.merge(left=, right=, how=, on/left_on/right_on=)`
 
 ### 주요 error
 - type(df['컬럼명'])
@@ -126,6 +132,7 @@ Pandas
 
     dataset.download('소상공인상권정보')
     dataset.download('서울시자전거')
+    dataset.download('민간아파트분양')
     ```
 ### IPython
 - Image 가져오기
