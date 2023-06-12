@@ -1,6 +1,6 @@
 Pandas
 
-### 파일입출력
+## 파일입출력
 - `pd.read_excel('경로/파일명', sheet_name = '시트명')`
     > sheet_name = None 이면 전체 시트를 읽어옴
 - `df.to_excel('경록/파일명', index=True)`  
@@ -9,7 +9,7 @@ Pandas
 - `pd.read_json('경로/파일명')`
 - `df.to_json('경로/파일명')`
 
-### 조회정렬필터
+## 조회정렬필터
 - `df.info()`: 컬럼별 정보 조회(데이터 개수, 타입 등)
 - `df.value_counts()`: 데이터 개수 조회
 - `df.ndim`: 데이터 프레임 차원 조회
@@ -28,7 +28,7 @@ Pandas
 - `df.iloc[1,3]`: loc와 유사하고 index만 허용
 - `df.isin(['값A', '값B'])`: 특정 값의 포함 여부 확인
 
-### 통계
+## 통계
 - `df.describe(include='object')`: 전반적인 주요 통계
 - `df.count()`: 전체 개수
 - `df.mean()`: 평균
@@ -48,7 +48,7 @@ Pandas
 - `df.mode()`: 최빈값
 - `df.corr()['컬럼명']`: 컬럼간 상관관계 (-1 ~ 1사이 값을 가짐, -1에 가까울 수록 반비례)
 
-### 복제및결측치
+## 복제및결측치
 - `df.copy()`: DataFrame 전체 복사
 - `df.isnull()`: 결측치 확인
 - `df.isnull().sum()`: 결측치 개수 확인
@@ -58,7 +58,7 @@ Pandas
 - `df.fillna('값')`: 결측치 채우기
 - `df.dropna(how='any/all')`: 결측치 제거 any 1개라도 NaN값 존재시 drop
 
-### 전처리
+## 전처리
 - `df['컬럼명'] = 값`: 컬럼 추가 (**컬럼 끝에 추가됨**)
 - `df.insert(index, 컬럼명, 값)`: 특정 위치에 컬럼 추가
 - `df.drop(index)`: index 행 삭제
@@ -85,7 +85,7 @@ Pandas
     - 데이터가 균등 분할 될 수 있도록 나눔
     - `pd.qcut(df, q=5)`
 
-### 고급 - apply()
+## 고급 - apply()
 - **apply()**
     - 데이터 전처리를 위한 함수를 생성하고 적용하는 것
     ```
@@ -117,12 +117,12 @@ Pandas
     - 병합 데이터셋 간 공통키를 기준으로 병합
     - `pd.merge(left=, right=, how=, on/left_on/right_on=)`
 
-### 주요 error
+## 주요 error
 - type(df['컬럼명'])
     - DataFrame에서 컬럼 **1개**를 Slicing했을 경우 해당 type은 Series임.
     - Series Type이기 때문에 DataFrame 관련 함수가 적용되지 않음.
 
-### Open API
+## Open API
 - 실시간 환율 정보 조회 API
 "https://api.exchangerate-api.com/v4/latest/USD"
 
@@ -134,7 +134,7 @@ Pandas
     dataset.download('서울시자전거')
     dataset.download('민간아파트분양')
     ```
-### IPython
+## IPython
 - Image 가져오기
     > Image('https://static1.squarespace.com/static/5006453fe4b09ef2252ba068/t/5090b249e4b047ba54dfd258/1351660113175/TItanic-Survival-Infographic.jpg')
 - 
